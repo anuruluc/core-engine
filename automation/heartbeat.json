@@ -1,0 +1,29 @@
+{
+  "serviceName": "core-engine",
+  "version": "1.2.3",
+  "status": "healthy",
+  "timestamp": "2024-10-27T10:00:00Z",
+  "dependencies": {
+    "database": {
+      "status": "healthy",
+      "responseTimeMs": 15
+    },
+    "messageQueue": {
+      "status": "healthy",
+      "messagesPending": 0
+    },
+    "cache": {
+      "status": "degraded",
+      "error": "Cache server overloaded"
+    }
+  },
+  "resourceUtilization": {
+    "cpuPercentage": 10.5,
+    "memoryUsageBytes": 524288000,
+    "diskSpaceFreeBytes": 10737418240
+  },
+    "customMetrics": {
+        "activeConnections": 25,
+        "requestsPerSecond": 120
+    }
+}
